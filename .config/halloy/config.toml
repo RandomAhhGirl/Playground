@@ -1,0 +1,30 @@
+# Halloy config.
+#
+# For a complete list of available options,
+# please visit https://halloy.chat/configuration.html`
+theme = "midnight"
+[servers.liberachat]
+nickname = "RandomAhhGirl"
+server = "irc.libera.chat"
+channels = ["#linux", "##", "##chat", "##trans", "#archlinux", "archlinux-offtopic", "##politics"]
+
+[servers.liberachat.sasl.plain]
+username = "RandomAhhGirl"
+password = "17Juli2011"
+
+[servers.cyberirc]
+nickname = "RandomAhhGirl"
+server = "irc.cyberirc.org"
+channels = ["cyberirc", "#help", "#chat", "#linux", "#cyberchat", "#gay"]
+
+[servers.chatlife]
+nickname = "RandomAhhGirl"
+server = "irc.chatlife.net"
+channels = ["#chatworld"]
+
+[notifications]
+direct_message = { sound = "bloop", show_toast = true }
+
+[notifications.highlight]
+sound = "dong"
+exclude = { users = ["NickServ"], channels = ["#linux", "##", "##trans", "##chat", "#archlinux", "##politics", "#archlinux-offtopic"] }
