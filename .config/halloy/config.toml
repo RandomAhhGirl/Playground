@@ -6,7 +6,7 @@ theme = "midnight"
 [servers.liberachat]
 nickname = "RandomAhhGirl"
 server = "irc.libera.chat"
-channels = ["#linux", "##", "##chat", "##trans", "#archlinux", "archlinux-offtopic", "##politics"]
+channels = ["#linux", "##", "##chat", "##trans", "#archlinux","##politics"]
 
 [servers.liberachat.sasl.plain]
 username = "RandomAhhGirl"
