@@ -53,5 +53,15 @@ if x == 1:
   else:
   print("Even")
 
-TODO:
-- Add more stuff
+
+Lists:
+You can make lists using [...], it's pretty cool and stuff. Like this:
+x = [20, 40]
+y = [60, 80]
+
+print(x + y)
+
+It's that easy ;3
+
+TODO =
+Add more stuff :P <--
