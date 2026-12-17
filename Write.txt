@@ -1,0 +1,54 @@
+Hello!
+Right now I'm writing this using Neovim, Neovim is a fork of classic Vim with a lot of new features and stuff!
+It's really neat :3
+you can write comments using #
+#Like this!
+
+Also you can write code so easily, like this:
+print("Hello world!")
+
+That's so easy :P
+
+Anyways I'll use this .txt file to document stuff down, hopefully I'll remember to do stuff
+Well anyways here's some projects that I need to do right now:
+- Work on my theme (I'm getting really lazy -_-)
+- Potentially look at new file managers or something
+- Potentially start a blog lol :P
+- Learn Python lol
+
+Uhhh...that's about it I guess :P
+
+Python stuff:
+Variables:
+Variables work like this, you designate a word/function and assign a string or number. Like this:
+x = 20
+PASSWORD_PHRASE = "Sarsparilla"
+
+Math (Ewww):
+You can do simple math like multiplication and addition, wow crazy. Like this:
+
+print(20 * 20)
+
+x = 30
+y = 20
+print (x + y - 40)
+
+Also you can do definitions to simplify stuff like this: 
+
+def add(a, b)
+    print(a + b)
+
+a = 2
+b = 2
+add(a, b)
+
+So yeah also you can import packages from Python to do stuff like this:
+
+import random
+
+x = random.randint(1, 2)
+
+if x == 1:
+  print("Odd")
+  else:
+  print("Even") 
