@@ -18,6 +18,18 @@ Well anyways here's some projects that I need to do right now:
 
 Uhhh...that's about it I guess :P
 
+Git stuff:
+Git is a pretty easy tool to use, the basic gist of Git goes like this:
+
+Git add <filename> --> make edits to the file --> git commit -m "Commit message"
+
+Look at how easy it is! :3, it's quite easy to understand once you get the basic commands
+
+If you want to work remotely, you can use "git push origin:main" to commit to my GitHub :3
+I like it because it's not too complicated to use, my only problem with it is just how procedural it is,
+like I have no idea why you need to add before making a change (yeah I know the reason is because if you didn't
+add it then Git didn't know what changed) it's still weird :/
+
 Python stuff:
 Variables:
 Variables work like this, you designate a word/function and assign a string or number. Like this:
