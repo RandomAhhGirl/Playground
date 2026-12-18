@@ -5,8 +5,10 @@
 theme = "midnight"
 [servers.liberachat]
 nickname = "RandomAhhGirl"
+realname = "Ryley (She/They)"
+metadata = { pronouns = "She/They", homepage = "https://en.pronouns.page/@RandomAhhGirl" }
 server = "irc.libera.chat"
-channels = ["#linux", "##", "##chat", "##trans", "#archlinux","##politics"]
+channels = ["#linux", "##", "##chat", "##trans", "#archlinux","##politics", "#archlinux-offtopic", "#git", "#spectrum", "#neovim", "#idleRPG"]
 
 [servers.liberachat.sasl.plain]
 username = "RandomAhhGirl"

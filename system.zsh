@@ -12,5 +12,5 @@ sudo pacman -Qdt
 sudo pacman -Syu
 sudo tlp start
 hyfetch
-cowsay "System cleanup done meow :3"
+cowsay "System cleanup done :3"
 timedatectl
