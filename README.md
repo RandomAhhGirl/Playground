@@ -5,7 +5,11 @@ You might be wondering "*Why is this random girl learning GitHub?*" It's because
 ## Why am I using Git?
 1. Because it's fun
 2. I wanna learn :P
-Yeah that's about it lol
+
+### Some stuff about me :P
+Hey my name is Ryley, and I'm a **VERY** incompetent programmer. Like I'm still struggling with the basics -_-
+Yeah it's kinda embarassing :( but it's fine because at least I'm having fun while doing it :P
+
 
 TODO:
 - [ ] Expand on the README file :P
