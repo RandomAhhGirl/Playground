@@ -30,6 +30,8 @@ I like it because it's not too complicated to use, my only problem with it is ju
 like I have no idea why you need to add before making a change (yeah I know the reason is because if you didn't
 add it then Git didn't know what changed) it's still weird :/
 
+Update: OMG IT WORKS, I can finally push to a remote repo. It took a while but thank god it works :P
+
 Python stuff:
 Variables:
 Variables work like this, you designate a word/function and assign a string or number. Like this:
