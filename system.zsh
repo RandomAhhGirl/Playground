@@ -14,3 +14,4 @@ sudo tlp start
 hyfetch
 cowsay "System cleanup done :3"
 timedatectl
+#System maintance done :)
