@@ -10,6 +10,9 @@ You might be wondering "*Why is this random girl learning GitHub?*" It's because
 Hey my name is Ryley, and I'm a **VERY** incompetent programmer. Like I'm still struggling with the basics -_-
 Yeah it's kinda embarassing :( but it's fine because at least I'm having fun while doing it :P
 
+### What is this repo for?
+This repo is for my own use, I'm basically using it for learning purposes and for storing my random assortment of Python
+files and .config files. Yeah it's pretty boring stuff to be honest :/
 
 TODO:
 - [ ] Expand on the README file :P
