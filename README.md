@@ -23,5 +23,9 @@ sudo pacman -Syu (or whatever your distro's equivalent)
 ```
 ```
 ```
+```
+```Hello
+```
+```
 TODO:
 - [ ] Expand on the README file :P
