@@ -76,6 +76,15 @@ print(x + y)
 
 It's that easy ;3
 
+Input:
+You can use input's in order to make responses which is kinda cool, like this:
+input("Meow")
+if input() == "Meow":
+  print("Cat")
+  else:
+  print("Not Cat")
+
+
 TODO =
 Meow :3 <--
 Add more stuff :P <--
