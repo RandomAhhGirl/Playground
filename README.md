@@ -14,5 +14,14 @@ Yeah it's kinda embarassing :( but it's fine because at least I'm having fun whi
 This repo is for my own use, I'm basically using it for learning purposes and for storing my random assortment of Python
 files and .config files. Yeah it's pretty boring stuff to be honest :/
 
+> [!IMPORTANT]
+Remember to do this:
+```bash
+```bash
+sudo pacman -Syu (or whatever your distro's equivalent)
+```
+```
+```
+```
 TODO:
 - [ ] Expand on the README file :P
