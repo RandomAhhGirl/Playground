@@ -17,7 +17,6 @@ files and .config files. Yeah it's pretty boring stuff to be honest :/
 > [!IMPORTANT]
 > Always remember to do this:
 ```bash
-```bash
 sudo pacman -Syu
 #Or whatever your distro's equivalent is lol
 ```
