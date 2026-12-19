@@ -16,4 +16,3 @@ files and .config files. Yeah it's pretty boring stuff to be honest :/
 
 TODO:
 - What was that? but anyways I need to make the README file look better
-```
