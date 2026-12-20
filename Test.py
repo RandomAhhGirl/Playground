@@ -58,9 +58,7 @@ def sum(var, lib):
 
 sum(var, lib)
 
-input() == "12345"
-if input() == "12345":
-    print("Sarsparilla")
-else:
-    print("WRONG ANSWER")
-    
+l = [1, 2, 3, 4, 5]
+v = [6, 7, 8, 9, 10]
+
+print(l + v)
