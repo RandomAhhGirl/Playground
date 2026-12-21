@@ -8,7 +8,8 @@ You might be wondering "*Why is this random girl learning GitHub?*" It's because
 
 ### Some stuff about me :P
 Hey my name is Ryley, and I'm a **VERY** incompetent programmer. Like I'm still struggling with the basics -_-
-Yeah it's kinda embarassing :( but it's fine because at least I'm having fun while doing it :P
+Yeah it's kinda embarassing :( but it's fine because at least I'm having fun while doing it, I'm not sure on what my future
+is but hey I like Linux at least so that's fun :P
 
 ### What is this repo for?
 This repo is for my own use, I'm basically using it for learning purposes and for storing my random assortment of Python
