@@ -5,6 +5,8 @@ You might be wondering "*Why is this random girl learning GitHub?*" It's because
 ## Why am I using Git?
 1. Because it's fun
 2. I wanna learn :P
+Well actually I wanna rant for a bit about Git, so here we go. Git is kinda annoying to use due to how you're practically
+forced to do things in a **VERY** specific way otherwise you get a merge conflict, it's quite annoying :/
 
 ### Some stuff about me :P
 Hey my name is Ryley, and I'm a **VERY** incompetent programmer. Like I'm still struggling with the basics -_-
