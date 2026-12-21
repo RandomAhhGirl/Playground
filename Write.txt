@@ -21,7 +21,7 @@ Uhhh...that's about it I guess :P
 Git stuff:
 Git is a pretty easy tool to use, the basic gist of Git goes like this:
 
-Git add <filename> --> make edits to the file --> git commit -m "Commit message"
+Make edits to the file --> git add <file> --> git commit -m "Commit message" --> git checkout main --> git merge master --> git push -u origin main
 
 Look at how easy it is! :3, it's quite easy to understand once you get the basic commands
 
