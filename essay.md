@@ -3,7 +3,6 @@ I'm just doing this in order to try out some more Markdown features, it's **REAL
 I'm gonna try to write some stuff I guess. It's a good way to learn, learning by doing it instead of reading.
 That's a pretty good idea so... Let's do it :p.
 
-----------
 # A day in a life of a loser
 Well...Hello there, it's me Ryley. A massive **FUCKING** loser that never does anything right in life, I just make
 everything worse. It's just how I am and how I act, I do horrible things for no reason other than "*OMG IT'S SO FUNNY
