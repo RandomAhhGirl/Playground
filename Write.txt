@@ -30,6 +30,9 @@ I like it because it's not too complicated to use, my only problem with it is ju
 like I have no idea why you need to add before making a change (yeah I know the reason is because if you didn't
 add it then Git didn't know what changed) it's still weird :/
 
+Git is extremely annoying to deal with to be honest, if you don't do something then it just won't work at all.
+I swear Git is secretly transphobic becase it's constantly messing up for seemingly no reason -_-
+
 Update: OMG IT WORKS, I can finally push to a remote repo. It took a while but thank god it works :P
 
 Python stuff:
