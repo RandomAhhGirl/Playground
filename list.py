@@ -20,3 +20,7 @@ add(a, b)
 min(a, b)
 
 mult(a, b)
+
+while a < 1000:
+    print(a, sep="/")
+    a, b = b,  b + a
