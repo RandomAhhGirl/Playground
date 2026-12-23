@@ -1,0 +1,37 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:git"
+rev = "67cefda"
+hash = "347cc6b190eb0c2fd60513cc7ae37412"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:vcs-files"
+rev = "67cefda"
+hash = "4f2a05edce73aef2bceb2ee2c134c8f2"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:full-border"
+rev = "67cefda"
+hash = "17ebde15c4349f90aedbc45984b98db2"
+
+[[plugin.deps]]
+use = "alchezar/age-badge"
+rev = "8d49457"
+hash = "c0d9ae7b74acc42fba3106de42a00561"
+
+[[plugin.deps]]
+use = "walldmtd/fs-usage"
+rev = "1b42083"
+hash = "28ac3655541321f006c25463419d719a"
+
+[[plugin.deps]]
+use = "ThomasVanRiel/repo-status"
+rev = "2b3ef8b"
+hash = "28fd4e30ed2aaf2e2bbabe38a22c67d0"
+
+[[plugin.deps]]
+use = "barbanevosa/linemode-plus"
+rev = "4d0d034"
+hash = "5d0ac26725d9a975bef1d0887374f10e"
+
+[flavor]
+deps = []
