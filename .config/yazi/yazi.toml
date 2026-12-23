@@ -23,3 +23,8 @@ group = "git"
 url   = "*/"
 run   = "git"
 group = "git"
+
+[[plugin.prepend_fetchers]]
+url   = "*/"
+run   = "repo-status"
+group = "repo-status"
