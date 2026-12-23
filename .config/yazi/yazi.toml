@@ -13,3 +13,13 @@ edit = [
 open = [
 	{ run = "xdg-open %s1", desc = "Open" },
 ]
+
+[[plugin.prepend_fetchers]]
+url   = "*"
+run   = "git"
+group = "git"
+
+[[plugin.prepend_fetchers]]
+url   = "*/"
+run   = "git"
+group = "git"
