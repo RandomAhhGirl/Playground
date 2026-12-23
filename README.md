@@ -1,5 +1,6 @@
 # Hello meow :3
 Right now I'm learning on how to code, right now I'm having a lot of fun just learning on how to use Git and GitHub lol
+turns out coding is both extremely boring and very memory intensive (in the sense that I need to think, and I don't like thinking)
 You might be wondering "*Why is this random girl learning GitHub?*" It's because it's fun. That's a pretty good reason to
 learn something, I like learning stuff that I find to be enjoyable
  
