@@ -1,6 +1,6 @@
 Hello!
 Right now I'm writing this using Neovim, Neovim is a fork of classic Vim with a lot of new features and stuff!
-It's really neat :3
+It's really neat. It's basically a full on IDE considering how many features Neovim has :3
 you can write comments using #
 #Like this!
 
