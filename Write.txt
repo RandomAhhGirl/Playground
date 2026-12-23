@@ -35,6 +35,12 @@ I swear Git is secretly transphobic becase it's constantly messing up for seemin
 
 Update: OMG IT WORKS, I can finally push to a remote repo. It took a while but thank god it works :P
 
+Yazi stuff:
+Yazi is a really fricking sick file manager, it's a TUI based file manager that's really easy to use and that's why I like it.
+Basically you can easily use either Vim inputs or just use the mouse/trackpad for navigation, and also you can use it for copy/pasting
+TODO:
+Add more here <--
+
 Python stuff:
 Variables:
 Variables work like this, you designate a word/function and assign a string or number. Like this:
