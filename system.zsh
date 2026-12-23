@@ -1,6 +1,6 @@
 #!/bin/zsh
 #This script is for automating system maintance stuff
-
+#I really have no idea on what I'm doing with this script
 #The following is for typical system clean up
 sudo pacman -Scc
 paru -Scc
