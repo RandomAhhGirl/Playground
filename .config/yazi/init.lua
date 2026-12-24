@@ -192,6 +192,23 @@ require("yatline-symlink"):setup({
     separator = "  ",
   }),
 
+  require("vscode-git-colors"):setup {
+    modified = "#e2c08d",
+    added = "#81b88b",
+    untracked = "#73c991",
+    deleted = "#c74e39",
+    updated = "#e4676b", -- conflict color
+    ignored = "#8c8c8c",
+    modified_sign = "M",
+    added_sign = "A",
+    untracked_sign = "U",
+    deleted_sign = "D",
+    updated_sign = "M",
+    ignored_sign = "",
+    dir_sign = "●",
+    order = 1500, -- linemode child order of the badge column
+  },
+
   require("full-border"):setup {
     -- Available values: "plain", "rounded"
     set = "rounded",
