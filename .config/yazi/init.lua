@@ -1,148 +1,237 @@
-require("githead"):setup({
-  order = {
-    "__spacer__",
-    "stashes",
-    "__spacer__",
-    "state",
-    "__spacer__",
-    "staged",
-    "__spacer__",
-    "unstaged",
-    "__spacer__",
-    "untracked",
-    "__spacer__",
-    "branch",
-    "remote_branch",
-    "__spacer__",
-    "tag",
-    "__spacer__",
-    "commit",
-    "__spacer__",
-    "behind_ahead_remote",
-    "__spacer__",
+require("yatline"):setup({
+  section_separator = { open = "", close = "" },
+  part_separator = { open = "", close = "" },
+  inverse_separator = { open = "", close = "" },
+
+  padding = { inner = 1, outer = 1 },
+
+  style_a = {
+    bg = "blue",
+    fg = "brightblue",
+    bg_mode = {
+      normal = "brightwhite",
+      select = "brightyellow",
+      un_set = "brightred",
+    },
+  },
+  style_b = { bg = "blue", fg = "brightblue" },
+  style_c = { bg = "blue", fg = "white" },
+
+  permissions_t_fg = "green",
+  permissions_r_fg = "yellow",
+  permissions_w_fg = "red",
+  permissions_x_fg = "cyan",
+  permissions_s_fg = "white",
+
+  tab_width = 20,
+
+  selected = { icon = "󰻭", fg = "yellow" },
+  copied = { icon = "", fg = "green" },
+  cut = { icon = "", fg = "red" },
+
+  files = { icon = "", fg = "blue" },
+  filtereds = { icon = "", fg = "magenta" },
+
+  total = { icon = "󰮍", fg = "yellow" },
+  success = { icon = "", fg = "green" },
+  failed = { icon = "", fg = "red" },
+
+  show_background = true,
+
+  display_header_line = true,
+  display_status_line = true,
+
+  component_positions = { "header", "tab", "status" },
+
+  header_line = {
+    left = {
+      section_a = {
+        { type = "line", name = "tabs" },
+      },
+      section_b = {},
+      section_c = {},
+    },
+    right = {
+      section_a = {
+        { type = "string", name = "date", params = { "%A, %d %B %Y" } },
+      },
+      section_b = {
+        { type = "string", name = "date", params = { "%X" } },
+      },
+      section_c = {
+        { type = "coloreds", custom = false, name = "symlink" }
+      },
+    },
   },
 
-  branch_borders = "{}",
-  branch_prefix = "|",
-  branch_color = "#7aa2f7",
-  remote_branch_color = "#9ece6a",
-  always_show_remote_branch = true,
-  always_show_remote_repo = true,
+  status_line = {
+    left = {
+      section_a = {
+        { type = "string", name = "tab_mode" },
+      },
+      section_b = {
+        { type = "string", name = "hovered_size" },
+      },
+      section_c = {
+        { type = "string",   name = "hovered_path" },
+        -- ===
 
-  tag_symbol = "󰓼",
-  always_show_tag = true,
-  tag_color = "#bb9af7",
+        { type = "coloreds", custom = false,       name = "githead" },
 
-  commit_symbol = "",
-  always_show_commit = true,
-  commit_color = "#e0af68",
-
-  staged_color = "#73daca",
-  staged_symbol = "●",
-
-  unstaged_color = "#e0af68",
-  unstaged_symbol = "✗",
-
-  untracked_color = "#f7768e",
-  untracked_symbol = "?",
-
-  state_color = "#f5c359",
-  state_symbol = "󱐋",
-
-  stashes_color = "#565f89",
-  stashes_symbol = "⚑",
+        { type = "coloreds", name = "count" },
+      },
+    },
+    right = {
+      section_a = {
+        { type = "string", name = "cursor_position" },
+      },
+      section_b = {
+        { type = "string", name = "cursor_percentage" },
+      },
+      section_c = {
+        { type = "string",   name = "hovered_file_extension", params = { true } },
+        { type = "coloreds", custom = false,                  name = "githead" },
+        { type = "coloreds", custom = false,                  name = "hostname_username" },
+        { type = "coloreds", name = "permissions" },
+        { type = "coloreds", custom = false,                  name = "disk-usage" },
+        { type = "coloreds", custom = false,                  name = "tab_path" },
+      },
+    },
+  },
 })
 
-require("git"):setup {
-  -- Order of status signs showing in the linemode
-  order = 1500,
-}
+require("yatline-disk-usage"):setup()
 
-require("full-border"):setup {
-  -- Available values: "plain", "rounded"
-  set = "rounded",
-}
-
-require("age-badge"):setup {
-  position = "left", -- "left" (default) or "right"
-  pad      = false,  -- add a blank cell on the outer side
-  compact  = true,   -- true (default) = 3 cells, false = roomier 5 cells
-}
-
-require("repo-status"):setup {
-  -- Order of the summary in the linemode (git.yazi uses 1500)
-  order = 1400,
-  -- Style of the summary
-  style = ui.Style():fg("yellow"),
-  -- Text shown before the branch name
-  icon = "󰊢 ",
-  -- Give every sign its own column, see "Alignment"
-  align = true,
-  -- The changed files in the preview, see "Changes in the preview"
-  preview = {
-    -- Largest part of the preview the changes may take, 0 to hide them
-    height = 0.5,
-    -- "short" like `git status --short`, "long" grouped like `git status`
-    format = "short",
-    -- Show the lines added and removed per file
-    stat = false,
+require("yatline-githead"):setup({
+  order = {
+    "branch",
+    "remote",
+    "tag",
+    "commit",
+    "behind_ahead_remote",
+    "stashes",
+    "state",
+    "staged",
+    "unstaged",
+    "untracked",
   },
-  -- Sign per status; set one to "" to hide that status
-  signs = {
-    conflicted = "=",
-    untracked = "?",
-    stashed = "$",
-    modified = "!",
-    staged = "+",
-    renamed = "»",
-    deleted = "✘",
-    ahead = "⇡",
-    behind = "⇣",
-    diverged = "⇕",
+
+  show_numbers = true, -- shows staged, unstaged, untracked, stashes count
+
+  show_branch = true,
+  branch_prefix = "",
+  branch_color = "blue",
+  branch_symbol = "",
+  branch_borders = "",
+
+  show_remote_branch = true,         -- only shown if different from local branch
+  always_show_remote_branch = false, -- always show remote branch even if it the same as local branch
+  always_show_remote_repo = false,   -- Adds `origin/` if `always_show_remote_branch` is enabled
+  remote_branch_prefix = ":",
+  remote_branch_color = "bright magenta",
+
+  show_tag = true, -- only shown if branch is not available
+  always_show_tag = false,
+  tag_color = "magenta",
+  tag_symbol = "#",
+
+  show_commit = true, -- only shown if branch AND tag are not available
+  always_show_commit = false,
+  commit_color = "bright magenta",
+  commit_symbol = "@",
+
+  show_behind_ahead_remote = true,
+  behind_remote_color = "bright magenta",
+  behind_remote_symbol = "⇣",
+  ahead_remote_color = "bright magenta",
+  ahead_remote_symbol = "⇡",
+
+  show_stashes = true,
+  stashes_color = "bright magenta",
+  stashes_symbol = "$",
+
+  show_state = true,
+  show_state_prefix = true,
+  state_color = "red",
+  state_symbol = "~",
+
+  show_staged = true,
+  staged_color = "bright yellow",
+  staged_symbol = "+",
+
+  show_unstaged = true,
+  unstaged_color = "bright yellow",
+  unstaged_symbol = "!",
+
+  show_untracked = true,
+  untracked_color = "blue",
+  untracked_symbol = "?",
+})
+
+require("yatline-hostname-username"):setup({
+  color = "silver",
+  mode = "both" -- "host", "user", "both"
+})
+
+require("yatline-symlink"):setup({
+    symlink_color = "white"
   },
-}
 
--- ~/.config/yazi/init.lua
-require("linemode-plus"):setup {
-  -- Date formatting mode
-  -- Available options:
-  --   "default" - Yazi's native format with conditional year display:
-  --               • For current year:     "MM/DD HH:mm"
-  --               • For other years:      "MM/DD  YYYY"
-  --
-  --   "custom"  - smart user-defined format with today detection:
-  --               • For today's files:     "HH:mm" (time only)
-  --               • For older files:       Custom date format from 'custom' table
-  --                 (configurable order, separator and year digits)
-  date_mode = "custom",
+  require("git"):setup {
+    -- Order of status signs showing in the linemode
+    order = 1500,
+  },
 
-  -- Custom format settings (only used when mode = "custom")
-  custom = {
-    -- Date components order
-    -- MUST contain all three components: "year", "month", "day"
-    -- Each component must appear exactly once (no duplicates)
-    --
-    -- All valid examples:
-    --   { "year", "month", "day" }     -- year → month → day
-    --   { "year", "day", "month" }     -- year → day → month
-    --   { "month", "year", "day" }     -- month → year → day
-    --   { "month", "day", "year" }     -- month → day → year
-    --   { "day", "year", "month" }     -- day → year → month
-    --   { "day", "month", "year" }     -- day → month → year
-    order = { "year", "month", "day" },
+  require("yatline-tab-path"):setup({
+    path_fg = "cyan",
+    filter_fg = "brightyellow",
+    search_label = " search",
+    filter_label = " filter",
+    no_filter_label = "",
+    flatten_label = " flatten",
+    separator = "  ",
+  }),
 
-    -- Separator between date components
-    -- Allowed separators: "-", "/", "."  (only these characters are supported)
-    --
-    -- Examples:
-    --   "-" -> 2026-02-20
-    --   "/" -> 2026/02/20
-    --   "." -> 2026.02.20
-    separator = "-",
+  require("full-border"):setup {
+    -- Available values: "plain", "rounded"
+    set = "rounded",
+  },
 
-    -- Number of digits for the year:
-    --   4 -> 2026 (full year)
-    --   2 -> 26   (short year)
-    year_digits = 4,
-  }
-}
+  require("age-badge"):setup {
+    position = "left", -- "left" (default) or "right"
+    pad      = false,  -- add a blank cell on the outer side
+    compact  = true,   -- true (default) = 3 cells, false = roomier 5 cells
+  },
+
+  require("repo-status"):setup {
+    -- Order of the summary in the linemode (git.yazi uses 1500)
+    order = 1400,
+    -- Style of the summary
+    style = ui.Style():fg("yellow"),
+    -- Text shown before the branch name
+    icon = "󰊢 ",
+    -- Give every sign its own column, see "Alignment"
+    align = true,
+    -- The changed files in the preview, see "Changes in the preview"
+    preview = {
+      -- Largest part of the preview the changes may take, 0 to hide them
+      height = 0.5,
+      -- "short" like `git status --short`, "long" grouped like `git status`
+      format = "short",
+      -- Show the lines added and removed per file
+      stat = false,
+    },
+    -- Sign per status; set one to "" to hide that status
+    signs = {
+      conflicted = "=",
+      untracked = "?",
+      stashed = "$",
+      modified = "!",
+      staged = "+",
+      renamed = "»",
+      deleted = "✘",
+      ahead = "⇡",
+      behind = "⇣",
+      diverged = "⇕",
+    },
+  })
