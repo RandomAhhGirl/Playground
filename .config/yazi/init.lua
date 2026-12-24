@@ -193,9 +193,9 @@ require("yatline-symlink"):setup({
   }),
 
   require("vscode-git-colors"):setup {
-    modified = "#e2c08d",
-    added = "#81b88b",
-    untracked = "#73c991",
+    modified = "#ffffff",
+    added = "#42a5f5",
+    untracked = "357ec1",
     deleted = "#c74e39",
     updated = "#e4676b", -- conflict color
     ignored = "#8c8c8c",
