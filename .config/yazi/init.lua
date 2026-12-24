@@ -6,8 +6,8 @@ require("yatline"):setup({
   padding = { inner = 1, outer = 1 },
 
   style_a = {
-    bg = "blue",
-    fg = "brightblue",
+    bg = "brightblue",
+    fg = "silver",
     bg_mode = {
       normal = "brightwhite",
       select = "brightyellow",
@@ -15,7 +15,7 @@ require("yatline"):setup({
     },
   },
   style_b = { bg = "blue", fg = "brightblue" },
-  style_c = { bg = "blue", fg = "white" },
+  style_c = { bg = "blue", fg = "silver" },
 
   permissions_t_fg = "green",
   permissions_r_fg = "yellow",
@@ -174,7 +174,7 @@ require("yatline-hostname-username"):setup({
 })
 
 require("yatline-symlink"):setup({
-    symlink_color = "white"
+    symlink_color = "brightblue"
   },
 
   require("git"):setup {
