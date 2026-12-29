@@ -35,9 +35,10 @@
     os_icon                 # os identifier
     dir                     # current directory
     vcs                     # git status
+    context
     # =========================[ Line #2 ]=========================
     newline                 # \n
-    # prompt_char           # prompt symbol
+    prompt_char           # prompt symbol
   )
 
   # The list of segments shown on the right. Fill it with less important segments.
