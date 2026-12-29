@@ -33,5 +33,25 @@ use = "barbanevosa/linemode-plus"
 rev = "4d0d034"
 hash = "5d0ac26725d9a975bef1d0887374f10e"
 
+[[plugin.deps]]
+use = "lpanebr/yazi-plugins:yatline-symlink"
+rev = "ea50bee"
+hash = "c48d6b0287ff3b17c9eee37afb08ee2a"
+
+[[plugin.deps]]
+use = "imsi32/yatline-githead"
+rev = "929e52c"
+hash = "8282baf02fcd6aac00ccad2276775358"
+
+[[plugin.deps]]
+use = "jaja360/yatline-hostname-username"
+rev = "448e8a1"
+hash = "9888b4708cb9fb7ecdac610f57d0389e"
+
+[[plugin.deps]]
+use = "blackdaemon/yatline-tab-path"
+rev = "0c99893"
+hash = "5add04cad5f77145509888c1fc4c4db1"
+
 [flavor]
 deps = []
