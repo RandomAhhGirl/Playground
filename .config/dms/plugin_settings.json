@@ -1,0 +1,108 @@
+{
+  "wallpaperCarousel": {
+    "enabled": true
+  },
+  "catWidget": {
+    "enabled": true,
+    "showCpuPercent": true
+  },
+  "bongoCat": {
+    "enabled": true,
+    "catSizePercent": 100,
+    "catYOffset": 0,
+    "catColorMode": "primary",
+    "classicIdle": true,
+    "mouseEnabled": true,
+    "selectedDevicePath": "all",
+    "showMetrics": true,
+    "soundEnabled": false,
+    "catSkin": "classic"
+  },
+  "fullscreenPowerMenu": {
+    "enabled": true,
+    "menuOpacity": 20,
+    "menuOrientation": "dynamic",
+    "dimOpacity": 0,
+    "primaryTintEnabled": true,
+    "showFirmware": true,
+    "showSwitchUser": false,
+    "showSoftReboot": false,
+    "showHibernate": true,
+    "tintIntensity": 30
+  },
+  "systemMonitorPlus": {
+    "enabled": true,
+    "cpuTempEnabled": true,
+    "ramUsageEnabled": true,
+    "gpuTempEnabled": true,
+    "diskPartitionUsageEnabled": true,
+    "networkSpeedEnabled": true,
+    "cpuUsageVisualStyle": "gauge",
+    "cpuUsageColorizeText": false,
+    "cpuUsageNormalColorKey": "widgetText",
+    "cpuTempVisualStyle": "gauge",
+    "cpuTempNormalColorKey": "widgetText",
+    "ramUsageVisualStyle": "gauge",
+    "ramUsageNormalColorKey": "widgetText",
+    "gpuTempVisualStyle": "gauge",
+    "diskPartitionUsageVisualStyle": "gauge",
+    "networkSpeedVisualStyle": "gauge",
+    "networkSpeedColorizeText": true,
+    "diskPartitionUsageIconName": "",
+    "cpuUsageIconName": "",
+    "cpuUsageUseValueColors": true,
+    "ramUsageTextMode": "percentage"
+  },
+  "quickCapture": {
+    "enabled": true
+  },
+  "networkIndicator": {
+    "enabled": false,
+    "preferredInterface": "proton-US"
+  },
+  "activateLinux": {
+    "enabled": true
+  },
+  "emojiLauncher": {
+    "enabled": true
+  },
+  "dankSoftwareDepot": {
+    "enabled": true,
+    "hideWhenUpToDate": true,
+    "confirmBeforeUpdate": true,
+    "updatesSnapshot": {
+      "ts": 1794994931,
+      "packages": []
+    },
+    "checkDurationSecs": 9,
+    "pillOpensWindow": false,
+    "runHistory": [
+      {
+        "seconds": 7,
+        "items": 5
+      },
+      {
+        "seconds": 1,
+        "items": 9
+      },
+      {
+        "seconds": 13,
+        "items": 11
+      }
+    ],
+    "lastRunFailures": {},
+    "lastUpdateUnix": 1794906747,
+    "justUpdated": {},
+    "pendingShellRunLog": {},
+    "rebootFlag": {
+      "bootId": "55112f4a-475c-4631-b067-3033e87eecc3",
+      "recommended": true
+    }
+  },
+  "uptimeBar": {
+    "enabled": true
+  },
+  "dankDesktopWeather": {
+    "enabled": true
+  }
+}
