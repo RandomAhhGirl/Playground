@@ -24,4 +24,4 @@ direct_message = { sound = "bloop", show_toast = true }
 
 [notifications.highlight]
 sound = "dong"
-exclude = { users = ["NickServ"], channels = ["#linux", "##", "##trans", "##chat", "#archlinux", "##politics", "#archlinux-offtopic"] }
+exclude = { users = ["NickServ", "ChanServ", "SaslServ"], channels = ["#linux", "##", "##trans", "##chat", "#archlinux", "##politics", "#archlinux-offtopic"] }
