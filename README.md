@@ -9,7 +9,7 @@ learn something, I like learning stuff that I find to be enjoyable
 2. I wanna learn :P
 <p>Well actually I wanna rant for a bit about Git, so here we go. Git is kinda annoying to use due to how you're practically
 forced to do things in a VERY specific way otherwise you get a merge conflict, it's quite annoying. Git kinda sucks in some ways
-  but it makes sense why git has become the industry standard for version control in software development:/</p>
+but it makes sense why git has become the industry standard for version control in software development:/</p>
 
 ### Some stuff about me :P
 Hey my name is Ryley, and I'm a **VERY** incompetent programmer. Like I'm still struggling with the basics -_-
