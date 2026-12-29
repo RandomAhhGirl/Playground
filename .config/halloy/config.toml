@@ -18,10 +18,6 @@ nickname = "RandomAhhGirl"
 server = "irc.cyberirc.org"
 channels = ["cyberirc", "#help", "#chat", "#linux", "#cyberchat", "#gay"]
 
-[servers.chatlife]
-nickname = "RandomAhhGirl"
-server = "irc.chatlife.net"
-channels = ["#chatworld"]
 
 [notifications]
 direct_message = { sound = "bloop", show_toast = true }
