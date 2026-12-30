@@ -13,3 +13,6 @@ I just sit there wallowing in my own disgusting life, I just sit around and wast
 I hate my skin I hate it some much, I want to just rip my skin off every time I look at myself in the mirror. When I look at myself
 I just see this...*Diseased* creature bearing the visage of a "man", when it moves I feel a sense of disgust and makes me want to throw up.
 Every day I wish I was born a woman, please god please 
+
+Sometimes I lay in bed and start to cry due to the fact that I'll **NEVER** be a woman ever, even if I did transition. There's always will be
+some social stigma that'll stick with me for the rest of my shitty chud life, I'll never be a woman I guess -_-
