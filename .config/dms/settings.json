@@ -272,7 +272,7 @@
       "noBackground": false,
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "widgetPadding": 8,
+      "widgetPadding": 7,
       "batteryColorMode": "level",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
@@ -375,7 +375,8 @@
       ],
       "islandNotch": false,
       "islandPlacement": "edge",
-      "surfaceColor": "sc"
+      "surfaceColor": "sc",
+      "islandSatelliteGap": 8
     },
     {
       "id": "dot1793260095732",
@@ -479,7 +480,7 @@
       "noBackground": true,
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "widgetPadding": 8,
+      "widgetPadding": 7,
       "batteryColorMode": "level",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
@@ -536,7 +537,8 @@
       "widgetFollowInterfaceStyle": true,
       "middleClickAction": "none",
       "clickActionFollowMouse": false,
-      "dot": true
+      "dot": true,
+      "islandSatelliteGap": 8
     }
   ],
   "desktopWidgetInstances": [
@@ -746,9 +748,10 @@
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 30,
-      "spacing": 4,
-      "itemSpacing": 4,
+      "spacing": 6,
+      "itemSpacing": 6,
       "margin": 0,
+      "notch": false,
       "bottomGap": -100,
       "transparency": 0.65,
       "followInterfaceStyle": false,
@@ -812,8 +815,8 @@
   "dmsWindowsFloatingSeeded": [
     "niri"
   ],
-  "popupTransparency": 1,
-  "foregroundLayerTransparency": 1,
+  "popupTransparency": 0.3,
+  "foregroundLayerTransparency": 0.14,
   "blurLayerOutlineOpacity": 0.4,
   "blurBorderEnabled": true,
   "fontFamily": "Noto Serif Bengali Medium",
@@ -1258,5 +1261,13 @@
   "controlCenterEditLayout": "docked",
   "settingsWindowLayout": "integrated",
   "blurForegroundLayers": true,
-  "blurBorderOpacity": 0.35
+  "blurBorderOpacity": 0.35,
+  "blurEnabled": true,
+  "blurBorderSeeded": true,
+  "blurStrength": 39,
+  "radiusMode": "scale",
+  "density": "compact",
+  "scrollbarsEnabled": true,
+  "reduceMotion": false,
+  "switchStateIcons": false
 }
