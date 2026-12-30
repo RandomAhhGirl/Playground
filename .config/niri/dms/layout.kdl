@@ -22,6 +22,11 @@ window-rule {
     draw-border-with-background false
 }
 
+blur {
+    passes 3
+    offset 2.8
+}
+
 layer-rule {
     match namespace="^dms:notification-popup$"
     block-out-from "screencast"
