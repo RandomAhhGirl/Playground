@@ -110,22 +110,11 @@
       "row": 4
     },
     {
-      "id": "diskUsage",
-      "enabled": true,
-      "instanceId": "mvqgxz127njnkltu8483syr20pco9a",
-      "mountPath": "/",
-      "showMountPath": true,
-      "w": 4,
-      "h": 1,
-      "col": 0,
-      "row": 5
-    },
-    {
       "id": "battery",
       "enabled": true,
       "w": 4,
       "h": 1,
-      "col": 4,
+      "col": 3.5,
       "row": 5
     },
     {
@@ -135,7 +124,7 @@
       "h": 1,
       "small": true,
       "col": 0,
-      "row": 7
+      "row": 8
     },
     {
       "id": "runningApps",
@@ -143,8 +132,8 @@
       "w": 4,
       "h": 1,
       "small": true,
-      "col": 4,
-      "row": 6
+      "col": 3.5,
+      "row": 7
     },
     {
       "id": "builtin_vpn",
@@ -158,13 +147,28 @@
       "id": "builtin_config_profiles",
       "enabled": true,
       "w": 3.5,
-      "h": 1
+      "h": 1,
+      "col": 0,
+      "row": 7
     },
     {
       "id": "screenshot",
       "enabled": true,
       "w": 3.5,
-      "h": 1
+      "h": 1,
+      "col": 4,
+      "row": 6
+    },
+    {
+      "id": "diskUsage",
+      "enabled": true,
+      "w": 3.5,
+      "h": 1,
+      "instanceId": "my9xozzm59a0i5r4myuwwfjbvdz4im",
+      "mountPath": "/",
+      "showMountPath": true,
+      "col": 0,
+      "row": 5
     }
   ],
   "appIdSubstitutions": [],
