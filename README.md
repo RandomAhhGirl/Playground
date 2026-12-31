@@ -18,7 +18,7 @@ is but hey I like Linux at least so that's fun :P
 
 ### What is this repo for?
 This repo is for my own use, I'm basically using it for learning purposes and for storing my random assortment of Python
-files and .config files. Yeah it's pretty boring stuff to be honest, I know it's not that interesting but hey I like doing
+files and .config files. Yeah it's pretty boring stuff to be honest, also it's kinda uhh... Insane looking? I know it's not that interesting but hey I like doing
 it so yeah :/
 
 > [!IMPORTANT]
