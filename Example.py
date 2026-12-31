@@ -7,8 +7,8 @@ def min(a, b):
 def mul(a, b):
     print(a * b)
 
-a = 3
-b = 6
+a = 8
+b = 9
 
 add(a, b)
 
