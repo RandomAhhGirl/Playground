@@ -30,6 +30,13 @@ age = 15
 if name =="Ryley" and age == 15:
     print("Wow Ryley, you're 15? You are very young!")
 
+
+x = 10*10
+y = 10*10
+
+if x == 100 and y == 100:
+    print("Yes both are equal")
+
 #Sec.2,3? Maybe some stuff with strings or whatever:
 dialouge_line = "Amazing day right %s? Right now it's like %d PM in the afternoon right now."
 name = "Rob"
