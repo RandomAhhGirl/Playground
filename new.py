@@ -1,0 +1,39 @@
+#This file would be a nice file to experiment with some new concepts that I've learned
+
+#Sec.1 List's galore:
+
+list_1 = [1,2,3,4,5]
+list_2 = [6,7,8,9,10]
+
+print(len(list_1))
+
+print(len(list_2))
+
+print(list_1 * 10)
+
+print(list_2 * 10)
+
+print(list_1 + list_2)
+
+print(list_1 == list_2)
+print(list_1 is list_2)
+
+if len((list_1)) > 3:
+    print("Wow that's long!")
+
+if len((list_2)) > 4:
+    print("Wow that's so lame...")
+
+#Sec.2 Some weird stuff with variables:
+name = "Ryley"
+age = 15
+if name =="Ryley" and age == 15:
+    print("Wow Ryley, you're 15? You are very young!")
+
+#Sec.2,3? Maybe some stuff with strings or whatever:
+dialouge_line = "Amazing day right %s? Right now it's like %d PM in the afternoon right now."
+name = "Rob"
+time_of_day = 2
+
+print(dialouge_line % (name, time_of_day))
+
