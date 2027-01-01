@@ -49,3 +49,5 @@ last_name = "Nicholson"
 convo_line = "Hey my name is %s %s"
 print(convo_line % (first_name, last_name))
 
+print("Hey I'm seeing if {fname} can work okay?".format(fname = "Mike"))
+
