@@ -51,3 +51,16 @@ print(convo_line % (first_name, last_name))
 
 print("Hey I'm seeing if {fname} can work okay?".format(fname = "Mike"))
 
+#Sec.3 If else or something:
+input = "Meow"
+output = "Purrrr"
+
+if input == "Meow" and output == "Purrrr":
+    print("Silly kitty meow")
+    pass
+else:
+    print("Not a kitty meow")
+    pass
+#Fyi I kinda hate how weird indents are -w-
+
+
