@@ -53,6 +53,8 @@ print(convo_line % (first_name, last_name))
 #And this is the cool new way to do strings lol
 print("Hey I'm seeing if {fname} can work okay?".format(fname = "Mike"))
 
+print("His name is {frst_nme} {lst_nme}".format(frst_nme = "fricking", lst_nme = "awesome"))
+
 #Sec.3 If else or something:
 input = "Meow"
 output = "Purrrr"
