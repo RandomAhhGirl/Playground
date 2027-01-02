@@ -73,8 +73,3 @@ a = 20
 b = 40
 add(a, b)
 
-#Joke code:
-true = "True"
-false = "false"
-if true == "True" and false == "false":
-        print("Yes that's correct")
