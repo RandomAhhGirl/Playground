@@ -71,4 +71,4 @@ def add(a, b):
 
 a = 20
 b = 40
-add(a, b)
+print(a, b)
