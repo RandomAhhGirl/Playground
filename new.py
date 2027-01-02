@@ -44,11 +44,13 @@ time_of_day = 2
 
 print(dialouge_line % (name, time_of_day))
 
+#Apparently this is the "old school" way to do it :/ 
 first_name = "Tom"
 last_name = "Nicholson"
 convo_line = "Hey my name is %s %s"
 print(convo_line % (first_name, last_name))
 
+#And this is the cool new way to do strings lol
 print("Hey I'm seeing if {fname} can work okay?".format(fname = "Mike"))
 
 #Sec.3 If else or something:
