@@ -65,4 +65,10 @@ else:
     pass
 #Fyi I kinda hate how weird indents are -w-
 
+#Sec.4 Def statements meow:
+def add(a, b):
+    print(a + b)
 
+a = 20
+b = 40
+add(a, b)
